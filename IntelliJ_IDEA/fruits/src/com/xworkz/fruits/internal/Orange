@@ -1,0 +1,21 @@
+package com.xworkz.fruits.internal;
+
+public class Orange extends Fruits {
+
+    public String fruitColor;
+    public int price;
+}
+    public Orange (String fruitColor, int price){
+    
+    this.fruitColor=fruitColor;
+    this.price=price;
+    
+    }
+public void showOrange(){
+
+    System.out.println("the fruitColor is="+fruitColor);
+}
+public void orangetPrice(){
+    System.out.println("the fruits price is ="+price);
+
+}
